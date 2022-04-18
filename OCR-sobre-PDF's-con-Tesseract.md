@@ -1,5 +1,6 @@
 ## Instrucciones para implementar OCR de documentos pdf en Ubuntu  / Debian, con Php y Symfony
 (Basado en la excelente librería https://github.com/thiagoalessio/tesseract-ocr-for-php)
+(https://parzibyte.me/blog/2019/05/18/instalar-tesseract-ocr-idioma-espanol-ubuntu/)
 
 <p>La idea es tener un comando que procese los archivos asociados pdf a una entidad, y efectue un reconocimiento óptico de caracteres sobre el contenido de cada pdf. El texto obtenido puede ser guardado en una tabla de la base de datos, hacerle algunas comprobaciones, etc.</p>
 <p>En este caso se va a buscar el nombre de la entidad para ver si la asociación entre la entidad y el pdf es la correcta</p>
@@ -15,6 +16,10 @@ tesseract -v
 tesseract 3.04.01
  leptonica-1.74.1
   libgif 5.1.4 : libjpeg 6b (libjpeg-turbo 1.5.1) : libpng 1.6.28 : libtiff 4.0.8 : zlib 1.2.8 : libwebp 0.5.2 : libopenjp2 2.1.2
+</pre>
+* instalar soporte para idioma español:
+<pre>
+apt-get install tesseract-ocr-spa -y
 </pre>
 
 2. Preparamos el comando Symfony
